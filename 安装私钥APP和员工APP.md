@@ -1,5 +1,3 @@
-# 安装私钥APP和员工APP
-
 <u>**box-Authorizer(私钥App)  box-Staff-Manager(员工App)的安装**</u>
 
 ​	BOX是一款全开源的软件，所有代码都可以从BOX官方GitHub仓库下载。为方便使用，BOX团队计划将上架私钥APP和员工APP到苹果官方APPStore。企业和个人也可以自行从GitHub社区仓库下载源代码，通过以下方式编译安装本手机端软件。
