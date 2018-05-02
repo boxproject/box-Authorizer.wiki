@@ -1,1 +1,1 @@
-Welcome to the box-Authorizer wiki!
+欢迎使用BOX产品！如何安装手机客户端请参看： https://github.com/boxproject/box-Authorizer/wiki/%E5%AE%89%E8%A3%85%E7%A7%81%E9%92%A5APP%E5%92%8C%E5%91%98%E5%B7%A5APP
